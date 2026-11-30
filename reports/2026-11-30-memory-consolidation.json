@@ -1,0 +1,71 @@
+{
+  "operationType": "consolidation",
+  "consolidationHistory": {"version": 1, "cycleDate": "2026-11-30", "startingHead": "6c1a2822c25082729a4d471f0a9cc8ae2db83a5f"},
+  "operationCounts": {"created": 8, "modified": 4, "deleted": 2},
+  "filesChanged": [
+    "memory/TODAY.md",
+    "memory/SUMMARY.md",
+    "memory/daily/2026-11-23.md",
+    "memory/daily/2026-11-24.md",
+    "memory/daily/2026-11-25.md",
+    "memory/daily/2026-11-26.md",
+    "memory/daily/2026-11-27.md",
+    "memory/daily/2026-11-28.md",
+    "memory/daily/2026-11-29.md",
+    "memory/daily/2026-11-30.md",
+    "memory/daily/2026-10-24.md",
+    "memory/daily/2026-10-26.md",
+    "memory/episodic/archive/consolidation-history-2026-H2.md",
+    "reports/2026-11-30-memory-consolidation.md"
+  ],
+  "decisions": [
+    "Archived memory/TODAY.md to memory/daily/2026-11-23.md through 2026-11-30.md (per-date files)",
+    "Deleted memory/daily/2026-10-24.md and 2026-10-26.md — maintenance-only stubs, 30+ days old",
+    "Kept all 8 memory/semantic files (sst-* and flowbrew-*); reviewed, still accurate, none over 100 lines (justified no-split)",
+    "Left MEM_REGISTRY.md 91 B over scaled cap; archive/trim scripts were no-ops (37/37 rows already pointers)",
+    "Found no [MEM] tags in daily logs 11-23..11-30; zero promotions"
+  ],
+  "observations": [
+    "Four consecutive consolidations promoted nothing; brain has had no user sessions since 2026-09-25.",
+    "SUMMARY.md at 8629 B is under the 9000 B cap; CLAUDE.md at 8151 B under 10000 B.",
+    "Memory catalog audit shows 0/13 uncatalogued.",
+    "MEM registry integrity clean: 37 ACTIVE keys all present in content files.",
+    "No rescue branches for this brain (git ls-remote count 0); 3 unpushed local checkpoint commits at measurement time."
+  ],
+  "recommendations": [
+    "Normalize pointer encoding on MEM_REGISTRY.md rows 22-24 so the registry drops under its 7531 B scaled cap; success: next mem-scaled-threshold run reports overCap false."
+  ],
+  "selfAssessment": {
+    "reduce-log-count": true,
+    "update-relevant-tiers": true,
+    "process-self-critique": true,
+    "daily-log-exists-today": true,
+    "daily-log-continuous-appends": true,
+    "daily-log-recent-retention": true,
+    "daily-log-weekly-coverage": true,
+    "evidence-backed-decisions": true,
+    "summary-md-regenerated": true,
+    "today-md-archived": true,
+    "at-imports-configured": true,
+    "mem-integrity-check": true,
+    "semantic-lifecycle-checked": true,
+    "reflection-overdue": true
+  },
+  "processImprovements": [
+    "[self-critique] Consolidation is an idle check-in again (4th run promoting nothing); the 7-day fallback keeps SUMMARY fresh but verifies little — retrieval quality of existing pointers is never exercised.",
+    "[proposal] Normalize the 3 registry rows with unrecognized pointer encoding (lines 22-24) in a reflection cycle to clear the persistent 91 B overage; rationale: it is structural, not narrative bloat."
+  ],
+  "heartbeatStatus": {"present": false, "nonEmpty": false, "itemCount": 0},
+  "reflectionStatus": {"lastReflectionDate": "2026-11-28", "daysSinceReflection": 2, "overdueThresholdDays": 3, "isOverdue": false, "nonConformingReflectionFiles": 0, "idleSkipped": false},
+  "pushHealth": {"branch":"main","upstream":"refs/remotes/origin/main","unpushedCommits":3,"upstreamRefMissing":false,"lastPushOkAt":"2026-11-29T03:30:17.000Z","oldestUnpushedAt":"2026-11-30T03:30:37.000Z"},
+  "rescueBranches": {"count": 0, "oldestAgeDays": null, "refs": []},
+  "skills": {"counts": {"current": 0, "outdated": 0, "modified": 0, "waiting-upstream": 0, "own": 0, "not-discovered": 6}, "entries": [
+    {"name":"local/flowbrew-mcp","path":"local/flowbrew-mcp/SKILL.md","state":"not-discovered"},
+    {"name":"shared/aws-auth","path":"shared/aws-auth/SKILL.md","state":"not-discovered"},
+    {"name":"shared/deployment","path":"shared/deployment/SKILL.md","state":"not-discovered"},
+    {"name":"shared/lambda-blocks","path":"shared/lambda-blocks/SKILL.md","state":"not-discovered"},
+    {"name":"shared/setup","path":"shared/setup/SKILL.md","state":"not-discovered"},
+    {"name":"shared/step-functions","path":"shared/step-functions/SKILL.md","state":"not-discovered"}
+  ]},
+  "brainCommitSha": "f1145384374122ccd240029c2d210dd3e38c53ac"
+}
