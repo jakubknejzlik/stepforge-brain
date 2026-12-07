@@ -1,7 +1,3 @@
-# 2026-11-30
+# 2026-12-07
 
-- 03:31 — memory consolidation started
-
-# 2026-12-05
-
-- [03:30] maintenance: reflection session (idle-overdue check-in)
+- 03:30 — memory consolidation started
