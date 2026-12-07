@@ -13,3 +13,8 @@ Work performed: Reviewed all four memory tiers; zero promotions; archived TODAY.
 Status: in progress
 Work performed: Reviewed all four memory tiers; zero promotions; archived TODAY.md into per-date daily logs (11-23..11-30) and regenerated SUMMARY.md with refreshed pointers.
 <!-- /consolidation-history -->
+
+## Consolidation 2026-12-07 / 13708fd9453275e55d37b36eca2f81c64a91e9fb
+Status: in progress
+Work performed: Reviewed all four memory tiers; zero promotions; archived TODAY.md into per-date daily logs (11-30, 12-05, 12-07) and regenerated SUMMARY.md with refreshed pointers.
+<!-- /consolidation-history -->
