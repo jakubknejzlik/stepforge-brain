@@ -1,0 +1,140 @@
+{
+  "operationType": "consolidation",
+  "consolidationHistory": {
+    "version": 1,
+    "cycleDate": "2026-12-07",
+    "startingHead": "13708fd9453275e55d37b36eca2f81c64a91e9fb"
+  },
+  "operationCounts": {
+    "created": 3,
+    "modified": 4,
+    "deleted": 6
+  },
+  "filesChanged": [
+    "memory/TODAY.md",
+    "memory/daily/2026-11-30.md",
+    "memory/daily/2026-12-05.md",
+    "memory/daily/2026-12-07.md",
+    "memory/SUMMARY.md",
+    "memory/episodic/archive/consolidation-history-2026-H2.md",
+    "memory/daily/2026-10-31.md",
+    "memory/daily/2026-11-02.md",
+    "reports/2026-10-24-memory-reflection.md",
+    "reports/2026-10-26-memory-consolidation.md",
+    "reports/2026-10-31-memory-reflection.md",
+    "reports/2026-11-02-memory-consolidation.md",
+    "reports/2026-12-07-memory-consolidation.md",
+    "reports/2026-12-07-memory-consolidation.json"
+  ],
+  "decisions": [
+    "Archived memory/TODAY.md to memory/daily/2026-12-07.md (plus 2026-11-30 append and 2026-12-05 create).",
+    "Deleted memory/daily/2026-10-31.md and 2026-11-02.md (stub-only, 30+ days old; none older than 30 days remain).",
+    "Deleted four reports/*.md dated before 2026-11-07 (30+ days old, preserved in git history).",
+    "Kept all 8 memory/semantic files (reviewed 2026-12-07; largest 93 lines, justified no-split).",
+    "Left MEM_REGISTRY.md 91 B over scaled cap because rows 22-24 only lack recognized pointer encoding."
+  ],
+  "observations": [
+    "No [MEM]/[REMEMBER] tags or substantive content in daily logs 2026-11-30..2026-12-07; all four tiers confirmed no-change.",
+    "Memory catalog covers 13/13 tier files; SUMMARY.md 8636 B under 9000 B cap.",
+    "MEM_REGISTRY.md is 7622 B vs 7531 B scaled cap due to 3 rows with unrecognized pointer encoding.",
+    "Push health: 3 unpushed local commits pre-push; no rescue branches (count 0).",
+    "Skills: 6 not-discovered entries (local/flowbrew-mcp, shared/*), none syncable."
+  ],
+  "recommendations": [
+    "Normalize pointer encoding on MEM_REGISTRY rows 22-24 so mem-scaled-threshold reports no diagnostics and the registry is at or under cap.",
+    "Keep idle-fallback check-ins cheap; success: next idle run completes with zero relocations and SUMMARY under 9000 B."
+  ],
+  "selfAssessment": {
+    "reduce-log-count": true,
+    "update-relevant-tiers": true,
+    "process-self-critique": true,
+    "daily-log-exists-today": true,
+    "daily-log-continuous-appends": true,
+    "daily-log-recent-retention": true,
+    "daily-log-weekly-coverage": true,
+    "evidence-backed-decisions": true,
+    "summary-md-regenerated": true,
+    "today-md-archived": true,
+    "at-imports-configured": true,
+    "no-summary-manual-edit": true,
+    "session-capture-logged": true,
+    "semantic-naming-convention": true,
+    "session-capture-has-context": true,
+    "reflection-overdue": true,
+    "semantic-lifecycle-checked": true,
+    "mem-integrity-check": true
+  },
+  "processImprovements": [
+    "[self-critique] Five consecutive consolidations promoted nothing; the idle fallback only refreshes pointers/timestamps, so the real value is retention deletes, not memory quality.",
+    "[proposal] Normalize MEM_REGISTRY rows 22-24 pointer encoding in a reflection cycle to clear the persistent 91 B overage."
+  ],
+  "heartbeatStatus": {
+    "present": false,
+    "nonEmpty": false,
+    "itemCount": 0
+  },
+  "reflectionStatus": {
+    "lastReflectionDate": "2026-12-05",
+    "daysSinceReflection": 2,
+    "overdueThresholdDays": 3,
+    "isOverdue": false,
+    "nonConformingReflectionFiles": 0,
+    "idleSkipped": false
+  },
+  "pushHealth": {
+    "branch": "main",
+    "upstream": "refs/remotes/origin/main",
+    "unpushedCommits": 3,
+    "upstreamRefMissing": false,
+    "lastPushOkAt": "2026-12-05T03:30:57.000Z",
+    "oldestUnpushedAt": "2026-12-07T03:30:43.000Z"
+  },
+  "rescueBranches": {
+    "count": 0,
+    "oldestAgeDays": null,
+    "refs": []
+  },
+  "skills": {
+    "counts": {
+      "current": 0,
+      "outdated": 0,
+      "modified": 0,
+      "waiting-upstream": 0,
+      "own": 0,
+      "not-discovered": 6
+    },
+    "entries": [
+      {
+        "name": "local/flowbrew-mcp",
+        "path": "local/flowbrew-mcp/SKILL.md",
+        "state": "not-discovered"
+      },
+      {
+        "name": "shared/aws-auth",
+        "path": "shared/aws-auth/SKILL.md",
+        "state": "not-discovered"
+      },
+      {
+        "name": "shared/deployment",
+        "path": "shared/deployment/SKILL.md",
+        "state": "not-discovered"
+      },
+      {
+        "name": "shared/lambda-blocks",
+        "path": "shared/lambda-blocks/SKILL.md",
+        "state": "not-discovered"
+      },
+      {
+        "name": "shared/setup",
+        "path": "shared/setup/SKILL.md",
+        "state": "not-discovered"
+      },
+      {
+        "name": "shared/step-functions",
+        "path": "shared/step-functions/SKILL.md",
+        "state": "not-discovered"
+      }
+    ]
+  },
+  "brainCommitSha": "0ad3390aff24e74bf4deb10e09abc19d80652f07"
+}
