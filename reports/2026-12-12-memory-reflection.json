@@ -1,0 +1,33 @@
+{
+  "operationType": "reflection",
+  "operationCounts": {"created": 1, "modified": 0, "deleted": 0},
+  "filesChanged": ["memory/episodic/reflection-2026-12-12.md"],
+  "decisions": [
+    "Kept memory/semantic/flowbrew-platform-bugs-resolved.md (93 lines) unsplit because it is under the 100-line review trigger.",
+    "Carried the FLOWBREW_API_TOKEN confirmation as Pending because no human has acted since reflection-2026-12-05.md."
+  ],
+  "observations": [
+    "All 8 semantic files are under 100 lines (max 93) and core files are under 15 lines.",
+    "Rescue-branch query succeeded with 0 refs; no HEARTBEAT.md or PENDING_ISSUES.md exists."
+  ],
+  "recommendations": [
+    "Have a human owner confirm the FLOWBREW_API_TOKEN workspace-mismatch fix — it blocks prod push 798a5810 and has been Pending since 2026-11-28 — success: a later reflection records a human-confirmed target and the item moves to Closed."
+  ],
+  "selfAssessment": {
+    "concrete-improvement-proposal": true,
+    "previous-recommendations-reviewed": true,
+    "gap-impact-analysis": true,
+    "verifiable-recommendations": true,
+    "deletion-with-preservation-evidence": true
+  },
+  "processImprovements": [
+    "[self-critique] Prior rec: \"carry FLOWBREW_API_TOKEN workspace-mismatch confirmation as [blocked]\" — status: pending; lifecycle: Pending; no human action since 2026-12-05.",
+    "[proposal] Escalate the FLOWBREW_API_TOKEN blocker to a named human owner via the next live session, since maintenance runs cannot post to Slack.",
+    "[blocked] Cannot confirm the FLOWBREW_API_TOKEN fix myself — needs a human owner."
+  ],
+  "heartbeatStatus": {"present": false, "nonEmpty": false, "itemCount": 0},
+  "reflectionStatus": {"lastReflectionDate": "2026-12-12", "daysSinceReflection": 0, "overdueThresholdDays": 3, "isOverdue": false, "nonConformingReflectionFiles": 0},
+  "rescueBranches": {"count": 0, "oldestAgeDays": null, "refs": []},
+  "skills": {"counts":{"current":0,"outdated":0,"modified":0,"waiting-upstream":0,"own":0,"not-discovered":6},"entries":[{"name":"local/flowbrew-mcp","state":"not-discovered"},{"name":"shared/aws-auth","state":"not-discovered"},{"name":"shared/deployment","state":"not-discovered"},{"name":"shared/lambda-blocks","state":"not-discovered"},{"name":"shared/setup","state":"not-discovered"},{"name":"shared/step-functions","state":"not-discovered"}]},
+  "brainCommitSha": "1593dd530273d436067a3c5ba2a2767f7cb7c213"
+}
