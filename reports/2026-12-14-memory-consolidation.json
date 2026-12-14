@@ -1,0 +1,52 @@
+{
+  "operationType": "consolidation",
+  "consolidationHistory": {"version": 1, "cycleDate": "2026-12-14", "startingHead": "d0353888663cc1f353629ccaf27448735a3e0919"},
+  "operationCounts": {"created": 2, "modified": 4, "deleted": 3},
+  "filesChanged": ["memory/TODAY.md","memory/daily/2026-12-07.md","memory/daily/2026-12-12.md","memory/daily/2026-12-14.md","memory/SUMMARY.md","memory/episodic/archive/consolidation-history-2026-H2.md","memory/daily/2026-11-07.md","memory/daily/2026-11-09.md","memory/daily/2026-11-13.md"],
+  "decisions": [
+    "Archived memory/TODAY.md to memory/daily/2026-12-07.md, 2026-12-12.md and 2026-12-14.md, one file per date section.",
+    "Deleted memory/daily/2026-11-07.md, 2026-11-09.md, 2026-11-13.md (30+ days old, stub-only, preserved in git history).",
+    "Skipped promotions because daily logs since 2026-12-07 hold only maintenance stub lines and no MEM tags.",
+    "Kept all 8 semantic files (max 93 lines, none contradicted); semantic split justified no-split.",
+    "Left MEM_REGISTRY.md 91 B over scaled cap because archive and trim scripts found nothing to relocate."
+  ],
+  "observations": [
+    "No user sessions since 2026-09-25; memory content is static and consolidation promotes nothing.",
+    "MEM_REGISTRY.md is 7622 B vs scaled cap 7531 B due to 3 rows with unrecognized pointer encoding.",
+    "Memory catalog audit complete: 13/13 tier files catalogued.",
+    "No own rescue branches found on origin (ls-remote succeeded, 0 refs)."
+  ],
+  "recommendations": [
+    "Have a human owner confirm the FLOWBREW_API_TOKEN workspace-mismatch fix so the prod push 798a5810 can proceed; verified when a reflection shows it resolved.",
+    "Normalize the 3 unrecognized pointer rows (lines 22-24) in MEM_REGISTRY.md so the registry drops under its scaled cap; verified when mem-scaled-threshold reports overCap false."
+  ],
+  "selfAssessment": {
+    "reduce-log-count": true,
+    "update-relevant-tiers": true,
+    "process-self-critique": true,
+    "meaningful-decisions": true,
+    "no-data-loss": true,
+    "daily-log-exists-today": true,
+    "daily-log-continuous-appends": true,
+    "daily-log-recent-retention": true,
+    "daily-log-weekly-coverage": true,
+    "evidence-backed-decisions": true,
+    "summary-md-regenerated": true,
+    "today-md-archived": true,
+    "at-imports-configured": true,
+    "mem-integrity-check": true,
+    "semantic-lifecycle-checked": true,
+    "reflection-overdue": true
+  },
+  "processImprovements": [
+    "[self-critique] Three consecutive idle consolidations promoted nothing; the 168h fallback run costs a full 12-step cycle for stub logs, so a lightweight idle path would cut waste.",
+    "[proposal] Let the guard skip stub-only cycles entirely and only refresh SUMMARY's timestamp, because no content has changed since 2026-09-25.",
+    "[blocked] MEM_REGISTRY.md 91 B over cap needs a human or base-brain fix for the unrecognized pointer encoding on rows 22-24."
+  ],
+  "heartbeatStatus": {"present": false, "nonEmpty": false, "itemCount": 0},
+  "reflectionStatus": {"lastReflectionDate": "2026-12-12", "daysSinceReflection": 2, "overdueThresholdDays": 3, "isOverdue": false, "nonConformingReflectionFiles": 0},
+  "pushHealth": {"branch":"main","upstream":"refs/remotes/origin/main","unpushedCommits":3,"upstreamRefMissing":false,"lastPushOkAt":"2026-12-12T03:30:48.000Z","oldestUnpushedAt":"2026-12-14T03:30:43.000Z"},
+  "rescueBranches": {"count": 0, "oldestAgeDays": null, "refs": []},
+  "skills": {"counts":{"current":0,"outdated":0,"modified":0,"waiting-upstream":0,"own":0,"not-discovered":6},"entries":[{"name":"local/flowbrew-mcp","path":"local/flowbrew-mcp/SKILL.md","state":"not-discovered"},{"name":"shared/aws-auth","path":"shared/aws-auth/SKILL.md","state":"not-discovered"},{"name":"shared/deployment","path":"shared/deployment/SKILL.md","state":"not-discovered"},{"name":"shared/lambda-blocks","path":"shared/lambda-blocks/SKILL.md","state":"not-discovered"},{"name":"shared/setup","path":"shared/setup/SKILL.md","state":"not-discovered"},{"name":"shared/step-functions","path":"shared/step-functions/SKILL.md","state":"not-discovered"}]},
+  "brainCommitSha": "fb2ded4835664b4d5fbb315250697e0d1cb5ee49"
+}
