@@ -1,7 +1,3 @@
-# 2026-12-07
+# 2026-12-14
 
-- 03:30 — memory consolidation started
-
-# 2026-12-12
-
-- [03:30] maintenance: reflection session (idle fallback)
+- 03:31 — memory consolidation started
