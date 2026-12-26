@@ -1,0 +1,34 @@
+{
+  "operationType": "reflection",
+  "operationCounts": {"created": 1, "modified": 1, "deleted": 0},
+  "filesChanged": ["memory/episodic/reflection-2026-12-26.md", "memory/TODAY.md"],
+  "decisions": [
+    "Kept all 8 semantic files intact because the largest, flowbrew-platform-bugs-resolved.md, is 93 lines (<100).",
+    "Carried the FLOWBREW_API_TOKEN blocker as Pending rather than escalating, since maintenance runs are silent."
+  ],
+  "observations": [
+    "memory/core/LEARNINGS.md is 14 lines and semantic/ files are 7-93 lines, all within size limits.",
+    "Rescue-branch query returned 0 refs for this brain."
+  ],
+  "recommendations": [
+    "Have the human owner confirm the FLOWBREW_API_TOKEN workspace-mismatch fix — the prod push 798a5810 has been blocked since 2026-09 — success: a daily log or episodic entry records the confirmation and the push proceeds."
+  ],
+  "selfAssessment": {
+    "concrete-improvement-proposal": true,
+    "previous-recommendations-reviewed": true,
+    "gap-impact-analysis": true,
+    "verifiable-recommendations": true,
+    "deletion-with-preservation-evidence": true
+  },
+  "processImprovements": [
+    "[self-critique] Prior rec: \"human owner confirms FLOWBREW_API_TOKEN workspace-mismatch fix\" — status: pending; lifecycle: Pending; no human action since 2026-12-19.",
+    "[proposal] Add a persistent human-visible channel for blocked items from silent maintenance runs, since reports alone have not produced action in 4 cycles.",
+    "[blocked] brain-skills reports nested local/ and shared/ skills as not-discovered; needs base-brain or owner guidance."
+  ],
+  "heartbeatStatus": {"present": false, "nonEmpty": false, "itemCount": 0},
+  "reflectionStatus": {"lastReflectionDate": "2026-12-26", "daysSinceReflection": 0, "overdueThresholdDays": 3, "isOverdue": false, "nonConformingReflectionFiles": 0, "idleSkipped": false},
+  "pushHealth": {"branch":"main","upstream":"refs/remotes/origin/main","unpushedCommits":0,"upstreamRefMissing":false,"lastPushOkAt":"2026-12-21T03:32:58.000Z","oldestUnpushedAt":null},
+  "rescueBranches": {"count": 0, "oldestAgeDays": null, "refs": []},
+  "skills": {"counts": {"current":0,"outdated":0,"modified":0,"waiting-upstream":0,"own":0,"not-discovered":6}, "entries": []},
+  "brainCommitSha": "42873aad7fb505b7db6296a8bf87acbb51a3f2c4"
+}
